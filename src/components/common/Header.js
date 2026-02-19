@@ -21,7 +21,7 @@ function Header() {
 
 const styles = {
   nav: {
-    backgroundColor: '#1c1e59d2',
+    backgroundColor: '#252642f0',
     padding: '15px 0',
     boxShadow: '0 2px 4px rgba(238, 14, 10, 0.82)',
   },
