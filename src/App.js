@@ -4,6 +4,8 @@ import Header from './components/common/Header';
 import Home from './pages/Home';
 import BusRoutes from './pages/BusRoutes';
 import LiveTracking from './pages/LiveTracking';
+import Login from './pages/Login';
+import Register from './pages/Register';
 
 function App() {
   return (
@@ -13,11 +15,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/routes" element={<BusRoutes />} />
         <Route path="/track" element={<LiveTracking />} />
-        <Route path="/login" element={
-          <div style={{padding: '40px', textAlign: 'center'}}>
-            <h2>Login - Coming Soon</h2>
-          </div>
-        } />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
     </BrowserRouter>
   );

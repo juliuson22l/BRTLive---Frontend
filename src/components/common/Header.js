@@ -13,6 +13,7 @@ function Header() {
           <Link to="/routes" style={styles.link}>Routes</Link>
           <Link to="/track" style={styles.link}>Track Bus</Link>
           <Link to="/login" style={styles.link}>Login</Link>
+          <Link to="/register" style={styles.link}>Register</Link>
         </div>
       </div>
     </nav>
